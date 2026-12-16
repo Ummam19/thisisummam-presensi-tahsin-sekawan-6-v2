@@ -5,7 +5,7 @@
  * Yang diproses hanya tabel pertama (halaman pertama).
  */
 export const GOOGLE_DOC_URL =
-  "https://docs.google.com/document/d/1TGxF21bauV8JJ97UyBUj-ZP4CgQ179Vo/edit?usp=sharing&ouid=100080793838470903286&rtpof=true&sd=true";
+  "https://docs.google.com/document/d/1C43x1xGjYrrU0uJ7AOVsdz27Ed3raOV-/edit?usp=sharing&ouid=100080793838470903286&rtpof=true&sd=true";
 
 export const REFRESH_MS = 60_000;
 
